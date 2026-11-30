@@ -15,14 +15,14 @@
   "sig": "MEUCIDAGdyVZT9S5+FH0KyW2IbMtNM5xkQQQ4PH2TnFWdMk2AiEAo2tmywCIZzdmzoXwDX+kcqVt4Ze+eszl7x2+E9sD1p4="
  },
  "relTest": {
-  "v": 601,
-  "name": "2.0.300",
-  "url": "https://raw.githubusercontent.com/mmatus1112/docuinspect-status/main/apk/DocuInspect-601.apk",
-  "sha256": "1555c6f0043b988c214ff255b6313a2038f2150aa6ef7c1871e6c1b887303a2e",
+  "v": 604,
+  "name": "2.0.303",
+  "url": "https://raw.githubusercontent.com/mmatus1112/docuinspect-status/main/apk/DocuInspect-604.apk",
+  "sha256": "982d761087665bc493e90102860d962ae1e8771bbca4514838ba43bc14a0142a",
   "notes": "Small improvements.",
   "min": 0,
-  "made": 1795888479403,
+  "made": 1796007441373,
   "test": true,
-  "sig": "MEUCIQDPQ4xiQwIfeA8S6ep7HEIHhO++gI3VzKHrg+lsHlsSugIgCVS9yG0rSRDuckB1OSFi67Nrmez3IXd/GMZPUGA+vbU="
+  "sig": "MEYCIQCAoqQQPyOpC1tK6PBB5XM8uY6AGR+OCDxuhJBQzGPwhwIhALnYmzGNkHclkMagnGxgetkMMZZYarOuLQJosGDl4j5q"
  }
 }
