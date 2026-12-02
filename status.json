@@ -5,14 +5,14 @@
  "sig": "MEUCIQC/WZF61rkiTsgOrS2yha2wAcFJRubuFBJSxde5VTEJhgIgVPhPYGmlatrddiEYiw4pKHBJAG1qx5ZiRusLhW+kOJo=",
  "owner": "J0Ru2dxPBtZfdc/oOBv0UbbvNuHghhSvDylGfGKjM/CQK8TZD4lYj45wrQgWhEmQpx8=",
  "rel": {
-  "v": 635,
-  "name": "2.0.334",
-  "url": "https://raw.githubusercontent.com/mmatus1112/docuinspect-status/main/apk/DocuInspect-635.apk",
-  "sha256": "5989bfc831dd5ea48ec807d1fcee520f386a5819c0dbb036ff895ef5a131492d",
-  "notes": "",
-  "min": 635,
-  "made": 1796191965557,
-  "sig": "MEYCIQCH0OfRZIP/f5Dbb74D4eV+6uFPg7JtFKHTqQhGU4c7SQIhAIJrSHk+CoMS+3gJ2xeGzFDh+gQvWW98h3rwFrJWRQno"
+  "v": 637,
+  "name": "2.0.336",
+  "url": "https://raw.githubusercontent.com/mmatus1112/docuinspect-status/main/apk/DocuInspect-637.apk",
+  "sha256": "9a3c32be496e4a4991569ac326c91893f7172a04f2a9d72208be6f02df4e9cc1",
+  "notes": "Small improvements.",
+  "min": 637,
+  "made": 1796194319598,
+  "sig": "MEQCIGBxE3rUvhFDp211wuaPwbktRRJQPREPwsPfxoLLYzLFAiAsuQvhlYm3NBezf1Jdc2pLC5pHrio/Ttfo8Oa2puRPYw=="
  },
  "relTest": {
   "v": 635,
